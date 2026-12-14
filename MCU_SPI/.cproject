@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+    <storageModule moduleId="org.eclipse.cdt.core.settings">
+        <cconfiguration id="com.ti.ccstudio.buildDefinitions.MSP432.Debug.1928974088">
+            <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.ti.ccstudio.buildDefinitions.MSP432.Debug.1928974088" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+                <externalSettings/>
+                <extensions>
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GASErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GLDErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GCCErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                </extensions>
+            </storageModule>
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                <configuration artifactExtension="out" artifactName="${ProjName}" buildProperties="" cleanCommand="${CG_CLEAN_CMD}" description="" id="com.ti.ccstudio.buildDefinitions.MSP432.Debug.1928974088" name="Debug" parent="com.ti.ccstudio.buildDefinitions.MSP432.Debug">
+                    <folderInfo id="com.ti.ccstudio.buildDefinitions.MSP432.Debug.1928974088." name="/" resourcePath="">
+                        <toolChain id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.DebugToolchain.1251161976" name="TI Build Tools" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.DebugToolchain" targetTool="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.linkerDebug.656948499">
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS.732891370" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS" valueType="stringList">
+                                <listOptionValue value="DEVICE_CONFIGURATION_ID=MSP432E401Y"/>
+                                <listOptionValue value="DEVICE_CORE_ID="/>
+                                <listOptionValue value="DEVICE_ENDIANNESS=little"/>
+                                <listOptionValue value="OUTPUT_FORMAT=ELF"/>
+                                <listOptionValue value="CCS_MBS_VERSION=70.0.0"/>
+                                <listOptionValue value="RUNTIME_SUPPORT_LIBRARY="/>
+                                <listOptionValue value="OUTPUT_TYPE=executable"/>
+                                <listOptionValue value="PRODUCTS=com.ti.SIMPLELINK_MSP432E4_SDK:4.20.0.12;sysconfig:1.28.0;"/>
+                                <listOptionValue value="PRODUCT_MACRO_IMPORTS={&quot;com.ti.SIMPLELINK_MSP432E4_SDK&quot;:[&quot;${COM_TI_SIMPLELINK_MSP432E4_SDK_INCLUDE_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_MSP432E4_SDK_LIBRARY_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_MSP432E4_SDK_LIBRARIES}&quot;,&quot;${COM_TI_SIMPLELINK_MSP432E4_SDK_SYMBOLS}&quot;,&quot;${COM_TI_SIMPLELINK_MSP432E4_SDK_SYSCONFIG_MANIFEST}&quot;],&quot;sysconfig&quot;:[&quot;${SYSCONFIG_TOOL_INCLUDE_PATH}&quot;,&quot;${SYSCONFIG_TOOL_LIBRARY_PATH}&quot;,&quot;${SYSCONFIG_TOOL_LIBRARIES}&quot;,&quot;${SYSCONFIG_TOOL_SYMBOLS}&quot;,&quot;${SYSCONFIG_TOOL_SYSCONFIG_MANIFEST}&quot;]}"/>
+                            </option>
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION.1289490181" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION" value="GNU_9.2.1:Free Software Foundation" valueType="string"/>
+                            <targetPlatform id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.targetPlatformDebug.918318395" name="Platform" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.targetPlatformDebug"/>
+                            <builder buildPath="${BuildDirectory}" id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.builderDebug.962889790" keepEnvironmentInBuildfile="false" name="GNU Make" parallelBuildOn="true" parallelizationNumber="optimal" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.builderDebug"/>
+                            <tool id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.compilerDebug.1843017072" name="GNU Compiler" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.compilerDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DEBUG.1381960711" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DEBUG" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STRICT_DWARF.716430599" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STRICT_DWARF" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DWARF_VERSION.250963255" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DWARF_VERSION" value="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DWARF_VERSION.3" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.INCLUDE_PATH.1353967346" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.INCLUDE_PATH" valueType="includePath">
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${SYSCONFIG_TOOL_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${PROJECT_ROOT}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_INSTALL_DIR}/source"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_INSTALL_DIR}/source/third_party/CMSIS/Include"/>
+                                    <listOptionValue value="${CG_TOOL_ROOT}/arm-none-eabi/include/newlib-nano"/>
+                                    <listOptionValue value="${CG_TOOL_ROOT}/arm-none-eabi/include"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DEFINE.738979253" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DEFINE" valueType="definedSymbols">
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_SYMBOLS}"/>
+                                    <listOptionValue value="${SYSCONFIG_TOOL_SYMBOLS}"/>
+                                    <listOptionValue value="DeviceFamily_MSP432E4"/>
+                                    <listOptionValue value="__MSP432E401Y__"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MCPU.116465591" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MCPU" value="cortex-m4" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MARCH.736016482" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MARCH" value="armv7e-m" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.CODE_STATE.2067112859" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.CODE_STATE" value="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.CODE_STATE.THUMB" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_C.327715439" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_C" value="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_C.C99" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_CPP.153210613" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_CPP" value="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.STD_CPP.CPP11" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MFLOAT_ABI.1948166759" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MFLOAT_ABI" value="hard" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MFPU.652505714" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.MFPU" value="fpv4-sp-d16" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.FUNCTION_SECTIONS.1750979402" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.FUNCTION_SECTIONS" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DATA_SECTIONS.1303381232" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.compilerID.DATA_SECTIONS" value="true" valueType="boolean"/>
+                            </tool>
+                            <tool id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.linkerDebug.656948499" name="GNU Linker" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.exe.linkerDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.OUTPUT_FILE.1653259427" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.OUTPUT_FILE" value="${ProjName}.out" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.MAP_FILE.1526889014" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.MAP_FILE" value="${ProjName}.map" valueType="string"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.GROUP_LIBS.822301781" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.GROUP_LIBS" value="false" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.SEARCH_PATH.1407261559" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.SEARCH_PATH" valueType="libPaths">
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_LIBRARY_PATH}"/>
+                                    <listOptionValue value="${SYSCONFIG_TOOL_LIBRARY_PATH}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_INSTALL_DIR}/source"/>
+                                    <listOptionValue value="${CG_TOOL_ROOT}/arm-none-eabi/lib/thumb/v7e-m/hard"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.LIBRARY.611730223" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.LIBRARY" valueType="libs">
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_MSP432E4_SDK_LIBRARIES}"/>
+                                    <listOptionValue value="${SYSCONFIG_TOOL_LIBRARIES}"/>
+                                    <listOptionValue value="ti/devices/msp432e4/driverlib/lib/gcc/m4f/msp432e4_driverlib.a"/>
+                                    <listOptionValue value="gcc"/>
+                                    <listOptionValue value="c"/>
+                                    <listOptionValue value="m"/>
+                                    <listOptionValue value="nosys"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.OTHER_FLAGS.1304208084" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.OTHER_FLAGS" valueType="stringList">
+                                    <listOptionValue value="-march=armv7e-m"/>
+                                    <listOptionValue value="-mthumb"/>
+                                    <listOptionValue value="-mfloat-abi=hard"/>
+                                    <listOptionValue value="-mfpu=fpv4-sp-d16"/>
+                                    <listOptionValue value="--specs=nano.specs"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.STATIC.769602050" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.STATIC" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.GC_SECTIONS.1866565273" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.linkerID.GC_SECTIONS" value="true" valueType="boolean"/>
+                            </tool>
+                            <tool id="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.hex.1293438855" name="GNU Objcopy Utility" superClass="com.ti.ccstudio.buildDefinitions.MSP432_GNU_9.0.hex"/>
+                        </toolChain>
+                    </folderInfo>
+                </configuration>
+            </storageModule>
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+        </cconfiguration>
+    </storageModule>
+    <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <project id="ethernet_with_lwip.com.ti.ccstudio.buildDefinitions.MSP432.ProjectType.572542018" name="MSP432" projectType="com.ti.ccstudio.buildDefinitions.MSP432.ProjectType"/>
+    </storageModule>
+</cproject>

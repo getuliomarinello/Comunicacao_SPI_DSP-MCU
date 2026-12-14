@@ -1,0 +1,11 @@
+[
+  {"e": "// === VALORES: mude mcu_valor; o DSP mostra em valor_do_mcu ==="},
+  {"e": "mcu_valor"},
+  {"e": "valor_do_dsp"},
+  {"e": "// === SAUDE DO SPI (1 = ok) ==="},
+  {"e": "g_mcu.dsp_ok"},
+  {"e": "//   ^ 0: DSP nao manda pacote SPI valido (ver spi_err_sof / spi_err_crc)"},
+  {"e": "g_mcu"},
+  {"e": "g_spiDiag"},
+  {"e": "//   ^ pkt_complete +1000/s = SPI ok | pkt_partial/resync subindo: ruido | blk_sem_sof: alguns ao ligar"}
+]

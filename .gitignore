@@ -1,0 +1,36 @@
+# ===== Code Composer Studio (CCS) =====
+# Pastas de compilacao (geradas pelo CCS ao compilar)
+Debug/
+Release/
+CPU1_RAM/
+CPU1_FLASH/
+
+# Workspace e arquivos locais do CCS / Eclipse
+.metadata/
+.launches/
+.clangd
+.clangd/
+*.launch
+RemoteSystemsTempFiles/
+
+# Arquivos gerados pelo compilador / linker
+*.obj
+*.o
+*.d
+*.out
+*.map
+*.hex
+*.bin
+*.lst
+*.pp
+*.elf
+
+# Arquivos compactados (o codigo ja esta nas pastas)
+*.zip
+*.rar
+*.7z
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

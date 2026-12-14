@@ -1,0 +1,23 @@
+[
+  {"e": "// === VALORES: mude meu_valor; ele volta em meu_valor_voltou ==="},
+  {"e": "meu_valor"},
+  {"e": "meu_valor_voltou"},
+  {"e": "valor_do_mcu"},
+  {"e": "mcu_ok"},
+  {"e": "// === TEMPO DE IDA E VOLTA DSP -> MCU -> DSP (ms) - escreva 1 em zerar_tempos para recomecar ==="},
+  {"e": "tempo_ida_volta_ms"},
+  {"e": "tempo_min_ms"},
+  {"e": "tempo_medio_ms"},
+  {"e": "tempo_max_ms"},
+  {"e": "pings_enviados"},
+  {"e": "pings_respondidos"},
+  {"e": "pings_perdidos"},
+  {"e": "zerar_tempos"},
+  {"e": "// === SAUDE DO SPI (1 = ok) ==="},
+  {"e": "Spi_diag.link_mcu"},
+  {"e": "Spi_diag.mcu_ve_dsp"},
+  {"e": "Spi_diag"},
+  {"e": "Spi_eco"},
+  {"e": "Spi_mcu"},
+  {"e": "Spi_tx"}
+]
